@@ -1,4 +1,4 @@
-'''         Part A
+'''         Part B
 Name: B.Avinash
 app no: CDS/2025/1393
 prn no: 250200410
